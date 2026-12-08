@@ -16,7 +16,7 @@
 
 ## Selected Work
 
-### Context-Aware AI Teammate · University of Michigan
+### [HAIT · Context-Aware AI Teammate](https://github.com/sumin6475/HAIT-system) · University of Michigan
 
 Early pilots showed that **when the chatbot spoke** could shape the discussion and make it harder to study **what it said**. I redesigned the system to decide when to speak separately from generating a reply, then tested four interaction modes. In the main study, the question-led mode earned **32% higher trust ratings** than the baseline.
 
