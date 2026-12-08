@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/myne-pocket-speaking-studio/id6799375053"><img alt="Try Myne on the App Store" src="https://img.shields.io/badge/Try%20Myne-0F766E?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/suminkim-ai"><img alt="Connect with Sumin on LinkedIn" src="https://img.shields.io/badge/LinkedIn-253651?style=for-the-badge"></a>
 </p>
 
